@@ -1,0 +1,17 @@
+D:\Tamweely Task\AddressBook.DAL\bin\Debug\net8.0\AddressBook.DAL.deps.json
+D:\Tamweely Task\AddressBook.DAL\bin\Debug\net8.0\AddressBook.DAL.runtimeconfig.json
+D:\Tamweely Task\AddressBook.DAL\bin\Debug\net8.0\AddressBook.DAL.dll
+D:\Tamweely Task\AddressBook.DAL\bin\Debug\net8.0\AddressBook.DAL.pdb
+D:\Tamweely Task\AddressBook.DAL\bin\Debug\net8.0\AddressBook.Models.dll
+D:\Tamweely Task\AddressBook.DAL\bin\Debug\net8.0\AddressBook.Models.pdb
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.csproj.AssemblyReference.cache
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.AssemblyInfoInputs.cache
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.AssemblyInfo.cs
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.csproj.CoreCompileInputs.cache
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressB.816831D9.Up2Date
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.dll
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\refint\AddressBook.DAL.dll
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.pdb
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\AddressBook.DAL.genruntimeconfig.cache
+D:\Tamweely Task\AddressBook.DAL\obj\Debug\net8.0\ref\AddressBook.DAL.dll

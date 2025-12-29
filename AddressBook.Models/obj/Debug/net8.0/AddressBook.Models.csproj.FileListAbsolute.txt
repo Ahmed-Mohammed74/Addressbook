@@ -1,0 +1,11 @@
+D:\Tamweely Task\AddressBook.Models\bin\Debug\net8.0\AddressBook.Models.deps.json
+D:\Tamweely Task\AddressBook.Models\bin\Debug\net8.0\AddressBook.Models.dll
+D:\Tamweely Task\AddressBook.Models\bin\Debug\net8.0\AddressBook.Models.pdb
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\AddressBook.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\AddressBook.Models.AssemblyInfoInputs.cache
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\AddressBook.Models.AssemblyInfo.cs
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\AddressBook.Models.csproj.CoreCompileInputs.cache
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\AddressBook.Models.dll
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\refint\AddressBook.Models.dll
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\AddressBook.Models.pdb
+D:\Tamweely Task\AddressBook.Models\obj\Debug\net8.0\ref\AddressBook.Models.dll

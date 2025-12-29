@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\Tamweely Task\AddressBook.API\bin\Release\net8.0\publish\</_PublishTargetUrl>
+    <History>True|2025-12-15T02:49:11.6262566Z||;True|2025-12-15T03:37:35.6637854+02:00||;True|2025-12-15T02:53:29.3548948+02:00||;False|2025-12-15T02:53:14.1005648+02:00||;True|2025-12-15T02:46:45.7370595+02:00||;True|2025-12-15T02:40:54.5710827+02:00||;True|2025-12-15T02:30:12.9362749+02:00||;True|2025-12-15T02:05:42.0142446+02:00||;True|2025-12-15T01:45:17.8515844+02:00||;True|2025-12-15T01:25:08.0005660+02:00||;True|2025-12-15T01:23:58.8785019+02:00||;True|2025-12-15T01:11:05.6422282+02:00||;True|2025-12-15T00:59:29.9538000+02:00||;True|2025-12-15T00:52:53.4913258+02:00||;True|2025-12-14T23:17:21.8051734+02:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Tamweely Task\\AddressBook.API\\wwwroot\\uploads\\photos\\7dd0b47a-408d-4c52-b83c-be11f7cd8f06_Yasuo 2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\7dd0b47a-408d-4c52-b83c-be11f7cd8f06_Yasuo 2.jpg"
+    },
+    {
+      "Id": "D:\\Tamweely Task\\AddressBook.API\\wwwroot\\uploads\\photos\\9920ac72-0075-4c9b-8de5-192a9ba346f8_Yasuo NightBringer.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\9920ac72-0075-4c9b-8de5-192a9ba346f8_Yasuo NightBringer.jpg"
+    },
+    {
+      "Id": "D:\\Tamweely Task\\AddressBook.API\\wwwroot\\uploads\\photos\\d5f36216-53fb-42a6-afba-c9bbda096d14_gamer.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\d5f36216-53fb-42a6-afba-c9bbda096d14_gamer.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AddressBook.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AddressBook.API.props",
+      "PackagePath": "build\\AddressBook.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AddressBook.API.props",
+      "PackagePath": "buildMultiTargeting\\AddressBook.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AddressBook.API.props",
+      "PackagePath": "buildTransitive\\AddressBook.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

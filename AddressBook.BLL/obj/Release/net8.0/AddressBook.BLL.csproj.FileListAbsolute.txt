@@ -1,0 +1,17 @@
+D:\Tamweely Task\AddressBook.BLL\bin\Release\net8.0\AddressBook.BLL.deps.json
+D:\Tamweely Task\AddressBook.BLL\bin\Release\net8.0\AddressBook.BLL.dll
+D:\Tamweely Task\AddressBook.BLL\bin\Release\net8.0\AddressBook.BLL.pdb
+D:\Tamweely Task\AddressBook.BLL\bin\Release\net8.0\AddressBook.DAL.dll
+D:\Tamweely Task\AddressBook.BLL\bin\Release\net8.0\AddressBook.Models.dll
+D:\Tamweely Task\AddressBook.BLL\bin\Release\net8.0\AddressBook.DAL.pdb
+D:\Tamweely Task\AddressBook.BLL\bin\Release\net8.0\AddressBook.Models.pdb
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressBook.BLL.csproj.AssemblyReference.cache
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressBook.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressBook.BLL.AssemblyInfoInputs.cache
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressBook.BLL.AssemblyInfo.cs
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressBook.BLL.csproj.CoreCompileInputs.cache
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressB.AB972A33.Up2Date
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressBook.BLL.dll
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\refint\AddressBook.BLL.dll
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\AddressBook.BLL.pdb
+D:\Tamweely Task\AddressBook.BLL\obj\Release\net8.0\ref\AddressBook.BLL.dll

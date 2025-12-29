@@ -1,0 +1,565 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Tamweely Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|d:\\tamweely task\\addressbook.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|solutionrelative:addressbook.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|d:\\tamweely task\\addressbook.models\\entities\\jobtitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|solutionrelative:addressbook.models\\entities\\jobtitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|d:\\tamweely task\\addressbook.models\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|solutionrelative:addressbook.models\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|d:\\tamweely task\\addressbook.models\\entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|solutionrelative:addressbook.models\\entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|d:\\tamweely task\\addressbook.models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|solutionrelative:addressbook.models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|d:\\tamweely task\\addressbook.models\\dtos\\contactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|solutionrelative:addressbook.models\\dtos\\contactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|d:\\tamweely task\\addressbook.dal\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|solutionrelative:addressbook.dal\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|d:\\tamweely task\\addressbook.dal\\repositories\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|solutionrelative:addressbook.dal\\repositories\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|d:\\tamweely task\\addressbook.dal\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|solutionrelative:addressbook.dal\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|d:\\tamweely task\\addressbook.dal\\repositories\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|solutionrelative:addressbook.dal\\repositories\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|d:\\tamweely task\\addressbook.dal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|solutionrelative:addressbook.dal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\jobtitleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\jobtitleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\ijobtitleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\ijobtitleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\helpers\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\helpers\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\controllers\\jobtitlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\controllers\\jobtitlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|d:\\tamweely task\\addressbook.bll\\addressbook.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C4752A54-55AB-4128-ADD5-A17DACD175FC}|AddressBook.BLL\\AddressBook.BLL.csproj|solutionrelative:addressbook.bll\\addressbook.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\addressbook.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\addressbook.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Tamweely Task\\AddressBook.DAL\\obj\\Debug\\net8.0\\ih3s1bzr.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddressBook.DAL\\obj\\Debug\\net8.0\\ih3s1bzr.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|d:\\tamweely task\\addressbook.dal\\migrations\\20251213045356_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764CF692-6EAA-4B7C-94BE-CED3F6A1D0B9}|AddressBook.DAL\\AddressBook.DAL.csproj|solutionrelative:addressbook.dal\\migrations\\20251213045356_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|d:\\tamweely task\\addressbook.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7613E17-7259-4BAD-B63E-0CF13D41D96E}|AddressBook.API\\AddressBook.API.csproj|solutionrelative:addressbook.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|d:\\tamweely task\\addressbook.models\\addressbook.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1B459036-FDDF-4D0B-A644-8A6FF2753E05}|AddressBook.Models\\AddressBook.Models.csproj|solutionrelative:addressbook.models\\addressbook.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Tamweely Task\\AddressBook.DAL\\obj\\Debug\\net8.0\\ih3s1bzr.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddressBook.DAL\\obj\\Debug\\net8.0\\ih3s1bzr.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "AddressBook.Models\\Entities\\User.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\User.cs",
+              "RelativeToolTip": "AddressBook.Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:39:51.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "AddressBook.DAL\\Repositories\\IContactRepository.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\IContactRepository.cs",
+              "RelativeToolTip": "AddressBook.DAL\\Repositories\\IContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:10:40.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "AddressBook.DAL\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "AddressBook.DAL\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:10:21.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContactDto.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.Models\\DTOs\\ContactDto.cs",
+              "RelativeDocumentMoniker": "AddressBook.Models\\DTOs\\ContactDto.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.Models\\DTOs\\ContactDto.cs",
+              "RelativeToolTip": "AddressBook.Models\\DTOs\\ContactDto.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:03:55.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.Models\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "AddressBook.Models\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.Models\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "AddressBook.Models\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:03:48.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\Contact.cs",
+              "RelativeDocumentMoniker": "AddressBook.Models\\Entities\\Contact.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\Contact.cs",
+              "RelativeToolTip": "AddressBook.Models\\Entities\\Contact.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA0wAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:02:55.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "AddressBook.Models\\Entities\\Department.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\Department.cs",
+              "RelativeToolTip": "AddressBook.Models\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:03:02.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JobTitle.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\JobTitle.cs",
+              "RelativeDocumentMoniker": "AddressBook.Models\\Entities\\JobTitle.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.Models\\Entities\\JobTitle.cs",
+              "RelativeToolTip": "AddressBook.Models\\Entities\\JobTitle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:03:09.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "AddressBook.DAL\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "AddressBook.DAL\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAswCEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:10:30.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "AddressBook.DAL\\Repositories\\ContactRepository.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.DAL\\Repositories\\ContactRepository.cs",
+              "RelativeToolTip": "AddressBook.DAL\\Repositories\\ContactRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:10:47.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.DAL\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AddressBook.DAL\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.DAL\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AddressBook.DAL\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:09:06.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JobTitleService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\JobTitleService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\JobTitleService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\JobTitleService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\JobTitleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:17:18.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IJobTitleService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IJobTitleService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\IJobTitleService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IJobTitleService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\IJobTitleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:17:09.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\IDepartmentService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IDepartmentService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:16:52.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IContactService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IContactService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\IContactService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IContactService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\IContactService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:16:31.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\IAuthService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:16:10.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\DepartmentService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAB0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:17:00.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\ContactService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\ContactService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\ContactService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\ContactService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:16:40.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Services\\AuthService.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Services\\AuthService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwB8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:16:21.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ExcelHelper.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\Helpers\\ExcelHelper.cs",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\Helpers\\ExcelHelper.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\Helpers\\ExcelHelper.cs",
+              "RelativeToolTip": "AddressBook.BLL\\Helpers\\ExcelHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:17:24.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JobTitlesController.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\JobTitlesController.cs",
+              "RelativeDocumentMoniker": "AddressBook.API\\Controllers\\JobTitlesController.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\JobTitlesController.cs",
+              "RelativeToolTip": "AddressBook.API\\Controllers\\JobTitlesController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:38:25.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "AddressBook.API\\Controllers\\ContactsController.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "AddressBook.API\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowCUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T05:09:02.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AddressBook.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AddressBook.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T04:54:59.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\Program.cs",
+              "RelativeDocumentMoniker": "AddressBook.API\\Program.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\Program.cs",
+              "RelativeToolTip": "AddressBook.API\\Program.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAF0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T04:55:02.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AddressBook.BLL.csproj",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.BLL\\AddressBook.BLL.csproj",
+              "RelativeDocumentMoniker": "AddressBook.BLL\\AddressBook.BLL.csproj",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.BLL\\AddressBook.BLL.csproj",
+              "RelativeToolTip": "AddressBook.BLL\\AddressBook.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-13T04:38:08.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "AddressBook.API\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "AddressBook.API\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowC8AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:28:31.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddressBook.API.csproj",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\AddressBook.API.csproj",
+              "RelativeDocumentMoniker": "AddressBook.API\\AddressBook.API.csproj",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\AddressBook.API.csproj",
+              "RelativeToolTip": "AddressBook.API\\AddressBook.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-13T04:38:29.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AddressBook.API\\appsettings.json",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\appsettings.json",
+              "RelativeToolTip": "AddressBook.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAACjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T04:55:01.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ih3s1bzr.sql ",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.DAL\\obj\\Debug\\net8.0\\ih3s1bzr.sql",
+              "RelativeDocumentMoniker": "AddressBook.DAL\\obj\\Debug\\net8.0\\ih3s1bzr.sql",
+              "ToolTip": "ih3s1bzr.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-14T21:07:22.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251213045356_init.cs",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.DAL\\Migrations\\20251213045356_init.cs",
+              "RelativeDocumentMoniker": "AddressBook.DAL\\Migrations\\20251213045356_init.cs",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.DAL\\Migrations\\20251213045356_init.cs",
+              "RelativeToolTip": "AddressBook.DAL\\Migrations\\20251213045356_init.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T04:53:56.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AddressBook.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AddressBook.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T04:59:42.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AddressBook.Models.csproj",
+              "DocumentMoniker": "D:\\Tamweely Task\\AddressBook.Models\\AddressBook.Models.csproj",
+              "RelativeDocumentMoniker": "AddressBook.Models\\AddressBook.Models.csproj",
+              "ToolTip": "D:\\Tamweely Task\\AddressBook.Models\\AddressBook.Models.csproj",
+              "RelativeToolTip": "AddressBook.Models\\AddressBook.Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-13T03:04:55.834Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
